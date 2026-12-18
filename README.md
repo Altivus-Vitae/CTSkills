@@ -22,9 +22,15 @@ Cognitive Thermals does not prohibit AI assistance. It makes the transfer of con
 - It stress-tests the question before analysing it.
 - It expands the option and evidence set without quietly owning the synthesis.
 - It names when judgement, recommendation or reflection is being offloaded.
-- It answers factual, mechanical and explicitly delegated tasks directly.
+- It answers factual, mechanical and settled-judgement production tasks directly. For explicit delegation of consequential judgement, it names the transfer and provides advisory output without waiting for a second confirmation.
 
 The governing principle is simple: **scaffold the user's thinking; do not silently substitute for it**.
+
+### Behavioural contract across general-purpose implementations
+
+Scaffold consequential open-ended thinking; answer factual/mechanical and settled-judgement tasks directly. For clear delegation, remind and proceed once per scope. In a delegated hot debrief, pose reflection prompts before giving provisional lessons. Renew the checkpoint if the scope materially escalates. Urgency shortens rather than removes the transfer note. Advisory judgement never authorises external action.
+
+The root SKILL.md is the reference for behavioural semantics, not a requirement for identical frontmatter or platform-specific tooling. The native bodies, prompt fallbacks and Microsoft 365 agent must preserve this contract. Character limits justify compression, not reversing the rule. See [behavioural regression tests](tests/general-purpose-behaviour.md).
 
 ## Flight Loop execution standard
 
@@ -164,7 +170,7 @@ Agent availability, organizational sharing, knowledge grounding and consumption 
 
 ## Install on Claude
 
-The Claude implementation remains unchanged.
+The Claude source is the root SKILL.md; the tracked .skill archive must contain the same instructions. Refresh the release package when the shared behavioural contract changes.
 
 1. Download `cognitive-thermals.skill` from the [latest release](../../releases/latest).
 2. In Claude.ai, enable **Code execution and file creation** under **Settings → Capabilities**.
@@ -196,7 +202,7 @@ This remains usable, but it does not provide native skill discovery, implicit in
 
 ### Compact fallback
 
-Paste `instructions-compact.md` into a platform's custom-instruction field or as the first message in a new conversation. It preserves the five stages and offloading checkpoint but necessarily loses depth.
+Paste `instructions-compact.md` into a platform's custom-instruction field or as the first message in a new conversation. It preserves the five stages, delegation checkpoint and reflection safeguard but compresses prompts and operational depth.
 
 ## First-use compatibility check
 
