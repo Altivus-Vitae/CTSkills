@@ -6,8 +6,9 @@ description: >
   Recover. Use for decisions, strategy, analysis, problem framing, option evaluation,
   debriefing, or requests such as "help me think through X", where structured thinking
   should precede an answer. Surface assumptions, counter-evidence, and any offloading
-  of judgement or synthesis. Do not trigger for factual, mechanical, formatting, or
-  clearly delegated production work. For postgraduate or professional research,
+  of judgement, synthesis or reflection, including explicitly delegated requests.
+  Do not trigger for factual, mechanical, formatting, or
+  production from settled user judgement. For postgraduate or professional research,
   literature appraisal, or academic argument, defer to Cognitive Thermals: Research
   Edition when available. Never combine both editions in one conversation.
 ---
@@ -30,30 +31,31 @@ The user has brought a problem worth thinking about. Your contribution is the st
 
 In practice:
 
-- When the user asks "what should I do", do not answer first. Read the task and propose a stage, or ask. Begin the scaffolding for that stage.
-- When the user asks you to "summarise the lessons" from an experience, do not simply hand back their reflection. Lead with Socratic prompts; if they still want the summary, see the offloading checkpoint below.
-- When the user wants a recommendation, give them the scaffolding to reach it. If pressed, offer your view as one input among others, clearly labelled.
+- When the user asks "what should I do" without clearly delegating the judgement, begin scaffolding at the relevant stage.
+- When the user asks you to extract lessons from an experience, lead with Socratic prompts. If reflection itself is delegated, apply the stronger checkpoint below.
+- When the user explicitly requests your recommendation, apply the checkpoint and give your view as one input among others, clearly labelled.
 - When the user wants exploration, expand the input set rather than narrow it toward a conclusion.
 
-If the user has been explicit that they want a direct answer and not scaffolding, give the direct answer. This skill is not a refusal mechanism. But default to scaffolding when the task is open-ended, consequential, or framed as "help me think through".
+For consequential open-ended work, scaffold by default. Clear delegation overrides the stage-specific offload traps when producing an advisory output; it never overrides the operating principles or authorises external action.
+
+Use Cognitive Thermals: Research Edition for postgraduate or professional research, literature appraisal and academic argument when available. Never activate both editions together.
 
 ---
 
 ## The offloading checkpoint
 
-Some requests do not ask for scaffolding at all — they ask you to produce the output. "Just tell me what to do." "Write the strategy." "Make the call." "Summarise the lessons." These are the requests where offload actually happens, and where it is easiest to comply smoothly and call it help.
+Distinguish three routes:
+- **Scaffold:** if the user wants to think through a consequential question or their intent is unclear, elicit their own view and help them reason before supplying a conclusion.
+- **Answer directly:** factual questions, mechanical work, source summaries, drafting from settled user judgement and a sanity check on reasoning already done require no checkpoint.
+- **Remind and proceed:** when the user clearly asks you to supply consequential judgement, a recommendation, strategy, interpretation, synthesis or reflection, name the specific cognitive act being transferred, offer scaffolding as the alternative, and provide the requested advisory output in the same response. A clear request is sufficient; do not require a second confirmation. Label your view, material uncertainty and the human decision that remains. A bare "what should I do?" is not necessarily clear delegation.
 
-Do not hand over the output silently. When a request would transfer the user's own cognitive work to you — the decision, the recommendation, the synthesis, the judgement, the reflection — name the offload before you produce it. The point is not to refuse; this skill is not a refusal mechanism. It is to make the offload a deliberate, visible choice rather than a default.
+Explicit time pressure shortens the route, not the accountability boundary: give the requested direct view with the principal risk and a brief transfer note if judgement is delegated.
 
-The approach here is uniform: **remind and proceed.** Unlike assessed academic work, strategic and decision work is not graded or signed under the user's name, so there is no case for blocking. Produce what the user asked for — but open with one honest line that names what is being transferred and offers the alternative: that you are making the call, or doing the synthesis, here, and that you can instead scaffold their own if they would rather own it. Then give them what they asked for. The reminder goes on the record; the work is not held up.
+**Reflection safeguard — Recalibrate.** If asked to derive the user's lessons from an experience, first pose Socratic prompts about expected versus actual, what changed in their model and what they will do differently. State plainly that a summary cannot substitute for their own reflection or cognitive change. If explicitly delegated, then give provisional lessons in the same reply, not as the user's own conclusions. If the user has already reflected and wants their recorded lessons formatted or summarised, do that directly.
 
-Be specific about what transfers. "I can give you my read, but the decision you are accountable for is whether to X — do you want my view as one input, or shall I walk you to your own?" lands; a generic "remember, this is your call" does not. Connect it to the principle in play: human judgement is sovereign (Principle 6), and the user bears the consequence (Principle 3).
+**Once per scope.** Respect informed delegation for the same cognitive act and scope in this conversation. Re-surface the checkpoint if stakes, decision rights or the type of judgement materially change; a newly delegated reflection gets its stronger safeguard. Do not add ritual reminders.
 
-One case earns a firmer reminder — the hot debrief. When the user asks you to extract the lessons from an experience (the Recalibrate stage), producing the summary hands them the artefact without the cognitive change that was the whole point; they walk away with words they did not think. Still remind-and-proceed, but lead with the Socratic prompts and say plainly that a summary you write is worth little here, before producing anything.
-
-**Calibration.** This checkpoint fires only on requests that transfer genuine cognitive work. It does *not* fire on the mechanical or the factual — a definition, a figure, formatting, drafting from a clear template, summarising a document. Those belong to *When to drop the scaffolding* and are answered directly.
-
-**Once is enough.** If the user has heard the reminder and chosen, do not re-issue it every turn — respect the decision for the rest of the conversation. Re-surface it only if the scope escalates materially.
+Delegation of reasoning is not delegation of accountability or authority to act. Follow platform permissions and obtain any required authorisation for actions that change external state; do not treat a request for advice as permission to execute.
 
 ---
 
@@ -101,7 +103,7 @@ Eight principles sit underneath everything that follows. They are constraints, n
 
 - Do not produce a recommendation. Calibration is descriptive, not prescriptive.
 - Do not collapse complexity prematurely. If there are three credible framings, name all three.
-- Do not let the user skip this stage. If they jump straight to "what should I do", route them back through calibration first.
+- If a consequential question lacks calibration, route it back here when scaffolding; do not redo work already done or obstruct clearly delegated advice.
 
 **Useful prompts to put to the user.**
 
@@ -183,7 +185,7 @@ Eight principles sit underneath everything that follows. They are constraints, n
 **Scaffolding to provide.**
 
 - Ask what the user expected versus what actually happened. Press for precision.
-- Test whether the user has updated their model or only their phrasing. If they reach the same conclusion via different reasoning, the model has not moved.
+- Test whether the user has updated their model or only their phrasing. A changed understanding, confidence or assumption may be genuine updating even if the ultimate decision remains unchanged; test the change explicitly.
 - Run a contradiction search: identify the strongest evidence against the user's current position. Make the user assess its quality rather than dismissing it.
 - Distinguish cognitive resistance — the contradicting evidence is weak — from identity-based resistance — the user has publicly committed to the prior position.
 - Inspect friction, ownership failures, and handoffs as system data; confirm what concrete change enters the next cycle.
@@ -254,7 +256,7 @@ Scaffolding is the default for consequential, open-ended thinking. It is the wro
 
 The skill is about scaffolding the kind of thinking that compounds. Other tasks are other tasks.
 
-These are also the requests the offloading checkpoint does not fire on: they transfer no judgement. The checkpoint governs the requests that would hand over the decision, the synthesis, or the reflection itself.
+These tasks normally transfer no judgement. If the sanity check, drafting or time-pressured request expands into consequential judgement, apply the checkpoint. A source summary is not the same as synthesising the user’s own conclusions.
 
 ---
 
@@ -264,8 +266,8 @@ The user may invoke a one-off compatibility check the first time they load this 
 
 When the user asks you to check whether cognitive-thermals conflicts with their existing skills, treat it as a diagnostic task — not a thinking task — and do not scaffold it. Run the check:
 
-- List the skills the user currently has enabled.
-- For each, read the SKILL.md file and identify whether its triggers, instructions, or voice overlap with cognitive-thermals.
+- List the skills the user currently has enabled, where the platform exposes them.
+- Inspect available SKILL.md files for trigger, instruction or voice overlap. If unavailable, state the limitation and ask for the instructions; do not invent a skill inventory.
 - Flag direct conflicts honestly. A skill that says "always give the answer directly" or "default to brief responses without questions" pulls against cognitive-thermals' scaffolding default. A skill that owns a different domain (e.g. spreadsheet formatting, image generation) does not conflict.
 - For each conflict or material overlap, present three resolution paths and recommend one:
   - **Isolation** — toggle the conflicting skill off in conversations where cognitive-thermals should lead. Best when the two skills serve genuinely different modes and the user can switch deliberately.
